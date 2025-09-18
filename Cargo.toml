@@ -1,0 +1,16 @@
+[workspace]
+members = [
+    "core",
+    "app",
+    "node_binding",
+]
+resolver = "2"
+
+[profile.release]
+panic = "abort"
+lto = "fat"
+codegen-units = 1
+opt-level = "s"
+strip = true
+
+

@@ -1,0 +1,9 @@
+target/
+result
+dist/
+*.swp
+*.DS_Store
+.direnv/
+.env
+
+

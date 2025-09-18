@@ -1,0 +1,16 @@
+{
+  "name": "seed-core-node-binding",
+  "version": "0.1.0",
+  "private": true,
+  "napi": {
+    "name": "node_binding"
+  },
+  "devDependencies": {
+    "@napi-rs/cli": "^2.18.0"
+  },
+  "scripts": {
+    "build": "napi build --release"
+  }
+}
+
+

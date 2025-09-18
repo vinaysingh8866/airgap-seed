@@ -1,0 +1,27 @@
+[package]
+name = "airgap-seed"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "airgap_seed"
+crate-type = ["rlib", "cdylib"]
+
+[dependencies]
+anyhow = "1"
+bip39 = "2"
+secrecy = "0.8"
+zeroize = { version = "1.6", features = ["zeroize_derive"] }
+rand = "0.8"
+bip32 = { version = "0.5", default-features = false, features = ["secp256k1", "std"] }
+k256 = { version = "0.13", default-features = false, features = ["arithmetic", "ecdsa"] }
+sha3 = "0.10"
+hex = "0.4"
+libc = "0.2"
+
+[build-dependencies]
+sha2 = "0.10"
+walkdir = "2"
+hex = "0.4"
+
+
